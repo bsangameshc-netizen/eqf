@@ -1,0 +1,42 @@
+<html>
+
+<head>
+    <title>small CSS demo</title>
+    <style>
+        .box {
+            width: 50px;
+            height: 50px;
+            color: white;
+            font-size: 10px;
+        }
+
+        .rel {
+            background: blue;
+            position: relative;
+            top: 10px;
+            left: 10px;
+        }
+
+        .fix {
+            background: green;
+            position: fixed;
+            top: 0;
+            right: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box fix">Fixed</div>
+
+    <div style="background: grey;" class="box">Static</div>
+
+    <div class="box rel">Relative</div>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+</body>
+
+</html>
